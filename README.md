@@ -9,6 +9,8 @@ I've applied them to my fork of JUCE 7.0.9 here: https://github.com/izzyreal/JUC
 To publish VMPC2000XL AUv2 and AUv3 as instrument as well as effect. JUCE allows only one AU subtype, but we need two.
 Some properties are hardcoded to make the code cleaner.
 
+Each format gets separate instrument and effect names: `Izmar: VMPC2000XL AUv2 inst`, `Izmar: VMPC2000XL AUv2 fx`, `Izmar: VMPC2000XL AUv3 inst`, and `Izmar: VMPC2000XL AUv3 fx`. The AU component identifiers remain unchanged.
+
 ## `auv2_auv3_expose_component_type.patch`
 
 A `std::string auComponentType` property is added to `juce::AudioProcessor`, which is immediately set in the AUv2 and AUv3 constructors to the component type, like `aumu`, `aumf`, etc.

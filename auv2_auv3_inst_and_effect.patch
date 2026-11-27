@@ -41,7 +41,7 @@ index 522002db49..6dc5b2e90b 100644
 -        {
 -            dict->createNewChildElement ("key")->addTextElement ("resourceUsage");
 -            auto* resourceUsageDict = dict->createNewChildElement ("dict");
-+            addPlistDictionaryKey (*dict, "name", "Izmar: VMPC2000XL AUv2");
++            addPlistDictionaryKey (*dict, "name", juce::String ("Izmar: VMPC2000XL AUv2 ") + (auType == "aumu" ? "inst" : "fx"));
 +            addPlistDictionaryKey (*dict, "description", pluginDescription);
 +            addPlistDictionaryKey (*dict, "factoryFunction", pluginAUExportPrefix + "Factory");
 +            addPlistDictionaryKey (*dict, "manufacturer", "Izmr");
@@ -109,7 +109,7 @@ index 522002db49..6dc5b2e90b 100644
  
 -        componentDict->createNewChildElement ("key")->addTextElement ("tags");
 -        auto* tagsArray = componentDict->createNewChildElement ("array");
-+            addPlistDictionaryKey (*componentDict, "name", "Izmar: VMPC2000XL AUv3");
++            addPlistDictionaryKey (*componentDict, "name", juce::String ("Izmar: VMPC2000XL AUv3 ") + (auType == "aumu" ? "inst" : "fx"));
 +            addPlistDictionaryKey (*componentDict, "description", pluginDescription);
 +            addPlistDictionaryKey (*componentDict, "factoryFunction", pluginAUExportPrefix + "FactoryAUv3");
 +            addPlistDictionaryKey (*componentDict, "manufacturer", "Izmr");
